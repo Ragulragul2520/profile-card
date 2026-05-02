@@ -13,7 +13,7 @@ const userData = [
         city : "London",
         description : "Full stack developer",
         skills : ["HTML","CSS","Java Script","Tailwind","Bootstrap","React","SQL","Mongo.db","Node.js","API" ],
-        online : true,
+        online : false,
         profile : "images/img2.jpg",
     },
     {

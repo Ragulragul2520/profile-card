@@ -45,7 +45,7 @@ h6{
   margin-left: 10px;
   margin-bottom: 10px;
   background-color: rgba(13, 5, 50, 0.93);
-  border-radius: 7px;
+  /* border-radius: 7px; */
   box-shadow: 5px 5px 30px -5px rgb(94, 62, 70);
   width: 300px;
   max-width: 100%;
@@ -83,12 +83,12 @@ h6{
 }
 
 .on {
-  border: 3px solid rgba(41, 179, 23, 0.897);
+  border: 3px solid rgba(53, 191, 15, 0.897);
   /* padding: 2px; */
 }
 
 .off {
-  border: 3px solid rgba(179, 23, 23, 0.897);
+  border: 3px solid rgba(202, 24, 24, 0.897);
   /* padding: 2px; */
 }
 
